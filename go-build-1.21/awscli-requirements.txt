@@ -1,7 +1,7 @@
 awscli==1.43.4
 botocore==1.41.4
 colorama==0.4.6
-docutils==0.22.3
+docutils==0.23.1
 jmespath==0.10.0
 pyasn1==0.6.1
 python-dateutil==2.9.0.post0

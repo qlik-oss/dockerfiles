@@ -1,7 +1,7 @@
 ## awscli will be installed using the official AWS CLI v2 bundled installer
 ## so we don't install awscli/botocore via pip. Keep other helper packages.
 colorama==0.4.6
-docutils==0.22.3
+docutils==0.23.1
 jmespath==1.0.1
 pyasn1==0.6.1
 python-dateutil==2.9.0.post0
